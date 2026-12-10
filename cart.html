@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Giỏ hàng | TECHSTORE
+  </title>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+  <script defer="" src="assets/js/app.js">
+  </script>
+ </head>
+ <body data-page="cart">
+  <div id="site-header">
+  </div>
+  <main class="container">
+   <div class="breadcrumb">
+    <a href="index.html">
+     Trang chủ
+    </a>
+    / Giỏ hàng
+   </div>
+   <h1 class="page-title">
+    Giỏ hàng của bạn
+   </h1>
+   <div class="cart-layout">
+    <section id="cartItems">
+    </section>
+    <aside>
+     <div id="cartSummary">
+     </div>
+     <div class="panel" style="margin-top:14px">
+      <h3 style="margin:0 0 8px;font-size:15px">
+       Mã giảm giá
+      </h3>
+      <div class="coupon-row">
+       <input aria-label="Mã giảm giá" id="couponCode" placeholder="Nhập mã WELCOME10"/>
+       <button class="btn btn-outline" id="applyCoupon">
+        Áp dụng
+       </button>
+      </div>
+      <a class="btn btn-primary btn-block" href="checkout.html">
+       Tiến hành thanh toán →
+      </a>
+      <a class="btn btn-outline btn-block" href="index.html#products" style="margin-top:8px">
+       Tiếp tục mua sắm
+      </a>
+     </div>
+    </aside>
+   </div>
+  </main>
+  <div id="site-footer">
+  </div>
+  <div aria-live="polite" class="toast" role="status">
+  </div>
+ </body>
+</html>
+
